@@ -192,11 +192,17 @@ iew preparation.     | [Live Demo](https://ca
 reerpilot-ph.vercel.app/) · [Source](https:/
 /github.com/KuroKami2023/careerpilot) |
 
-| **Search Quality Studio** | Retrieval evaluation tool comparing BM25 and semantic search with metrics and experiment comparison. | [Live Demo](https://search-quality-studio.vercel.app/) - [Source](https://github.com/KuroKami2023/search-quality-studio) |
-| **Agent Mission Control** | AI agent trace inspector with nested timing, retry/failure detection, token usage, and trace comparison. | [Live Demo](https://agent-mission-control-app.vercel.app/) - [Source](https://github.com/KuroKami2023/agent-mission-control) |
-| **Agent Action Control** | Tool permission gateway with deny-by-default authorization, human approvals, replay prevention, and audit logging. | [Live Demo](https://agent-action-control.vercel.app/) - [Source](https://github.com/KuroKami2023/agent-action-control) |
 ---
 
+
+
+---
+
+## AI Engineering Projects
+
+- [Search Quality Studio](https://github.com/KuroKami2023/search-quality-studio) - Retrieval evaluation tool comparing BM25 and semantic search. [Live Demo](https://search-quality-studio.vercel.app/)
+- [Agent Mission Control](https://github.com/KuroKami2023/agent-mission-control) - AI agent trace inspector with nested timing and trace comparison. [Live Demo](https://agent-mission-control-app.vercel.app/)
+- [Agent Action Control](https://github.com/KuroKami2023/agent-action-control) - Tool permission gateway with approvals and audit logging. [Live Demo](https://agent-action-control.vercel.app/)
 
 ## Areas of Interest
 
@@ -253,7 +259,5 @@ actical software. Automating repetitive work.
 https://capsule-render.vercel.app/api?type=wa
 ving&color=0:58A6FF,100:0d1117&height=110&sec
 tion=footer&reversal=false" width="100%"/>
-
-
 
 
