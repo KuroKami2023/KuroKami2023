@@ -2,9 +2,9 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi%2C+I%27m+Gerome+Blanco;Software+Engineer+%7C+Automation+Developer;AI+Automation)](https://github.com/KuroKami2023)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi%2C+I%27m+Gerome+Blanco;Software+%26+Automation+Engineer;Electron+Apps+%7C+APIs+%7C+Workflow+Automation)](https://github.com/KuroKami2023)
 
-Building software applications, workflow automations, integrations, and AI-powered solutions.
+Building software applications, workflow automations, and integrations that remove the manual step.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-58A6FF?style=flat&logo=vercel&logoColor=white)](https://gerome-blanco.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gerome-blanco/)
@@ -16,14 +16,14 @@ Building software applications, workflow automations, integrations, and AI-power
 
 ## About Me
 
-I'm a Software Engineer with 2+ years of experience developing software applications, business process automations, system integrations, and AI-powered workflows.
+I'm a Software & Automation Engineer with 2+ years of experience developing software applications, business process automations, system integrations, and document pipelines.
 
 My work combines traditional software engineering with automation platforms and cloud technologies to build practical solutions for real-world business processes.
 
-- Currently working as a Software Engineer.
+- Currently working as a Software & Automation Engineer.
 - Experienced in desktop applications, backend development, REST APIs, and workflow automation.
-- Interested in AI agents, intelligent document processing, and automation architecture.
-- Building independent projects focused on SaaS, productivity, and business automation.
+- Interested in document processing, workflow orchestration, and automation architecture.
+- Building independent projects focused on finance, HR, data, and ecommerce operations automation.
 - Continuously exploring ways to make software systems more efficient, maintainable, and scalable.
 
 **Portfolio:** [gerome-blanco.vercel.app](https://gerome-blanco.vercel.app)
@@ -41,13 +41,12 @@ My work combines traditional software engineering with automation platforms and 
 ![Electron](https://img.shields.io/badge/Electron-47848F?style=flat&logo=electron&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
 
-### Automation & AI
+### Automation
 
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
 ![Workato](https://img.shields.io/badge/Workato-5A3EE0?style=flat)
 ![UiPath](https://img.shields.io/badge/UiPath-FA4616?style=flat&logo=uipath&logoColor=white)
 ![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=flat&logo=powerautomate&logoColor=white)
-![OpenAI](https://img.shields.io/badge/AI_Integrations-412991?style=flat&logo=openai&logoColor=white)
 
 ### Databases & Cloud
 
@@ -62,29 +61,26 @@ My work combines traditional software engineering with automation platforms and 
 
 ## Featured Projects
 
-A selection of independent projects exploring software engineering, automation, AI integrations, and practical business applications.
+Five working tools — each with a landing page, live demo, and full technical + user documentation.
 
 | Project | Description | Links |
 | --- | --- | --- |
-| **FlowForge** | Visual workflow automation platform featuring nodes, triggers, webhooks, scheduling, and AI integrations. | [Live Demo](https://flowforge-ph.vercel.app/) · [Source](https://github.com/KuroKami2023/flowforge) |
-| **InvoiceFlow** | Invoice processing application with document uploads, OCR, AI-assisted data extraction, human review, and structured exports. | [Live Demo](https://invoiceflow-ph.vercel.app/) · [Source](https://github.com/KuroKami2023/invoiceflow) |
-| **DocLens** | Intelligent document processing for extracting and organizing information from invoices, receipts, resumes, and contracts. | [Live Demo](https://doclens-ai.vercel.app/) · [Source](https://github.com/KuroKami2023/doclens) |
-| **DataPilot** | Data analysis tool for CSV profiling, data cleaning, visualization, and AI-assisted insights. | [Live Demo](https://datapilot-ph.vercel.app/) · [Source](https://github.com/KuroKami2023/datapilot) |
-| **CareerPilot** | Job application assistant for resume analysis, job description insights, transparent matching, and interview preparation. | [Live Demo](https://careerpilot-ph.vercel.app/) · [Source](https://github.com/KuroKami2023/careerpilot) |
-| **Search Quality Studio** | Retrieval evaluation tool comparing BM25 and semantic search with metrics and experiment comparison. | [Live Demo](https://search-quality-studio.vercel.app/) · [Source](https://github.com/KuroKami2023/search-quality-studio) |
-| **Agent Mission Control** | AI agent trace inspector with nested timing, retry/failure detection, token usage, and trace comparison. | [Live Demo](https://agent-mission-control-app.vercel.app/) · [Source](https://github.com/KuroKami2023/agent-mission-control) |
-| **Agent Action Control** | Tool permission gateway with deny-by-default authorization, human approvals, replay prevention, and audit logging. | [Live Demo](https://agent-action-control.vercel.app/) · [Source](https://github.com/KuroKami2023/agent-action-control) |
+| **PayTrail** | Invoice ledger with duplicate blocking, approval workflow, due-date aging, and drafted payment reminders. | [Live Demo](https://gerome-blanco.vercel.app/invoice-ledger/landing.html) · [Source](https://github.com/KuroKami2023/paytrail) |
+| **SheetOps** | Spreadsheet cleaner and reconciler — counted trimming, date normalisation, de-duplication, and two-file key reconciliation. | [Live Demo](https://gerome-blanco.vercel.app/sheetops/landing.html) · [Source](https://github.com/KuroKami2023/sheetops) |
+| **HireFlow** | Onboarding runner generating owned, dated checklists from a start date, with overdue flags and per-hire progress. | [Live Demo](https://gerome-blanco.vercel.app/onboarding-runner/landing.html) · [Source](https://github.com/KuroKami2023/hireflow) |
+| **CrewTime** | Attendance & payroll reconciler turning punch exports into a defensible payroll summary with a full exception report. | [Live Demo](https://gerome-blanco.vercel.app/attendance-reconciler/landing.html) · [Source](https://github.com/KuroKami2023/crewtime) |
+| **SellerHub** | Marketplace order sync with stock-checked packing, tracking capture, and drafted buyer messages. | [Live Demo](https://gerome-blanco.vercel.app/seller-order-sync/landing.html) · [Source](https://github.com/KuroKami2023/sellerhub) |
 
 ---
 
 ## Areas of Interest
 
 - Business Process Automation
-- AI Agents and LLM Integrations
-- Intelligent Document Processing
+- Document Processing Pipelines
+- HR & Payroll Automation
 - API Development and System Integrations
 - Desktop Application Development
-- SaaS Architecture
+- Ecommerce Operations Automation
 - Backend Engineering
 - Workflow Orchestration
 
