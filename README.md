@@ -65,11 +65,11 @@ Five working tools — each with a landing page, live demo, and full technical +
 
 | Project | Description | Links |
 | --- | --- | --- |
-| **PayTrail** | Invoice ledger with duplicate blocking, approval workflow, due-date aging, and drafted payment reminders. | [Live Demo](https://gerome-blanco.vercel.app/invoice-ledger/landing.html) · [Source](https://github.com/KuroKami2023/paytrail) |
-| **SheetOps** | Spreadsheet cleaner and reconciler — counted trimming, date normalisation, de-duplication, and two-file key reconciliation. | [Live Demo](https://gerome-blanco.vercel.app/sheetops/landing.html) · [Source](https://github.com/KuroKami2023/sheetops) |
-| **HireFlow** | Onboarding runner generating owned, dated checklists from a start date, with overdue flags and per-hire progress. | [Live Demo](https://gerome-blanco.vercel.app/onboarding-runner/landing.html) · [Source](https://github.com/KuroKami2023/hireflow) |
-| **CrewTime** | Attendance & payroll reconciler turning punch exports into a defensible payroll summary with a full exception report. | [Live Demo](https://gerome-blanco.vercel.app/attendance-reconciler/landing.html) · [Source](https://github.com/KuroKami2023/crewtime) |
-| **SellerHub** | Marketplace order sync with stock-checked packing, tracking capture, and drafted buyer messages. | [Live Demo](https://gerome-blanco.vercel.app/seller-order-sync/landing.html) · [Source](https://github.com/KuroKami2023/sellerhub) |
+| **Invoice Ledger** | Invoice ledger with duplicate blocking, approval workflow, due-date aging, and drafted payment reminders. | [Live Demo](https://gerome-blanco.vercel.app/invoice-ledger/landing.html) · [Source](https://github.com/KuroKami2023/invoice-ledger) |
+| **Spreadsheet Cleaner** | Spreadsheet cleaner and reconciler — counted trimming, date normalisation, de-duplication, and two-file key reconciliation. | [Live Demo](https://gerome-blanco.vercel.app/spreadsheet-cleaner/landing.html) · [Source](https://github.com/KuroKami2023/spreadsheet-cleaner) |
+| **Onboarding Runner** | Onboarding runner generating owned, dated checklists from a start date, with overdue flags and per-hire progress. | [Live Demo](https://gerome-blanco.vercel.app/onboarding-runner/landing.html) · [Source](https://github.com/KuroKami2023/onboarding-runner) |
+| **Attendance & Payroll Reconciler** | Attendance & payroll reconciler turning punch exports into a defensible payroll summary with a full exception report. | [Live Demo](https://gerome-blanco.vercel.app/attendance-reconciler/landing.html) · [Source](https://github.com/KuroKami2023/attendance-reconciler) |
+| **Seller Order Sync** | Marketplace order sync with stock-checked packing, tracking capture, and drafted buyer messages. | [Live Demo](https://gerome-blanco.vercel.app/seller-order-sync/landing.html) · [Source](https://github.com/KuroKami2023/seller-order-sync) |
 
 ---
 
